@@ -23,11 +23,9 @@
     "cssnano": "^3.10.0",
     "eslint": "^4.19.1",
     "eslint-config-google": "^0.9.1",
+    "injected-css": "^0.4.1",
     "postcss-cssnext": "^3.1.0",
     "webpack": "^3.8.1",
     "webpack-dev-server": "^2.9.3"
-  },
-  "dependencies": {
-    "injected-css": "^0.4.1"
   }
 }
